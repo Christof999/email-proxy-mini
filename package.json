@@ -1,0 +1,11 @@
+{
+  "name": "email-proxy-mini",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimaler Mail-Versand über das eigene SMTP-Postfach als Vercel Function",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "nodemailer": "^7.0.0" }
+}
